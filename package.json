@@ -1,0 +1,9 @@
+{
+  "name": "egcs-alliance-translator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node src/bot.mjs", "test": "node --test" },
+  "dependencies": { "discord.js": "14.22.1" }
+}
