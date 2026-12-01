@@ -1,4 +1,4 @@
-# EGCS Alliance Translator
+# Alliance Translator
 
 A Discord bot for multilingual game communities. Run `/set-language` once, then click **🌐 Translate** under a message. The bot sends the translation as an **Only you can see this** reply in Discord.
 
